@@ -96,7 +96,8 @@ public class GastoController {
                 gasto.getResponsavelRecebimento(),
                 gasto.getEtapaCategoria(),
                 gasto.getSubcategoria(),
-                gasto.getParcelas().stream().map(this::toParcelaResponseDTO).toList()
+                gasto.getParcelas().stream().map(this::toParcelaResponseDTO).toList(),
+                gasto.getCriadoEm()
         );
     }
 
