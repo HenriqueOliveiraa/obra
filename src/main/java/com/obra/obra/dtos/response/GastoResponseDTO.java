@@ -9,6 +9,7 @@ import lombok.NoArgsConstructor;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.util.List;
 
 @Data
@@ -31,4 +32,5 @@ public class GastoResponseDTO {
     private CategoriaOrcamento etapaCategoria;
     private String subcategoria;
     private List<ParcelaResponseDTO> parcelas;
+    private LocalDateTime criadoEm;
 }
